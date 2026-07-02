@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "Funding Bitcoin Development"
+title:  "Funding Open Source Development"
 date:   2020-10-16 12:57:39 -0500
-categories: bitcoin funding
+categories: funding
+redirect_from:
+  - /bitcoin/funding/funding-bitcoin-development/
 ---
 
 I'm grateful that [Chaincode](https://chaincode.com/) doesn't have an open grant process. It's an enormous time investment to do well. After convincing the higher-ups that grants are a good idea, the real heroes dig in to read all those applications and talk with dozens of candidates. Over this couple of years, it's been a thrill to see an uptick in dev funding. I've witnessed life-changing grants that allow developers and researchers to turn 100% of their attention to Bitcoin development. That trend seems to be accelerating with more individuals and bitcoin businesses recognizing the importance of supporting the devs that secure our Bitcoin future. In fact, when I first wrote this in the fall of 2020, finding funding for all the qualified devs was an issue. Now (November 2023), there is an excess of money without enough quality devs.
@@ -19,7 +21,7 @@ Most of my conversations about funding Bitcoin devs often focus on the present n
 
 ## Who to give to?
 
-Finding who to give to is a more nuanced problem than finding the money.  It's an enormous undertaking to find deserving candidates. Because Bitcoin has no central foundation or trusted center, we don't have a great system for those looking to simply write a check rather than diving deep into the project's commit history. (See post on [Bitcoin 501(c)(3)s](/bitcoin/501(c)(3)/funding/501c3s-for-bitcoin/)) There are a few approaches that have seemed to work:
+Finding who to give to is a more nuanced problem than finding the money.  It's an enormous undertaking to find deserving candidates. Because Bitcoin has no central foundation or trusted center, we don't have a great system for those looking to simply write a check rather than diving deep into the project's commit history. (See post on [Bitcoin 501(c)(3)s](/501(c)(3)/funding/501c3s-for-bitcoin/)) There are a few approaches that have seemed to work:
 
 1. **Give to an organization:** Whatever your opinion on [OpenSats](https://opensats.org/), [HRF](https://hrf.org/donate-bitcoin/), or [Brink](https://brink.dev) once you write the check, you can feel good and let someone else worry about who to give it to. These are tax-deductible too. Alternatively, given the excess of donors right now and the lack of quality devs, maybe consider education programs like [BitShala](https://www.bitshala.org/). (*Disclosure*: I work in education and Bitshala)
 2. **Hire a superhero:** [Spiral](https://spiral.xyz/) is giving out a lot of grants. [Steve Lee](https://spiral.xyz/#team) is everywhere and knows everyone. If you are building something like a Spiral or launching a $500K+ grant program and you can find one of those people that can manage the process, your job just got a lot easier.

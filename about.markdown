@@ -12,4 +12,4 @@ You can find me at:
 [GitHub](https://github.com/adamjonas)
 [Twitter](https://twitter.com/adamcjonas)
 
-I work at [Chaincode Labs](https://chaincode.com) and [Fulcrum](https://fulcrum.science).
+I work at [Fulcrum](https://fulcrum.science).

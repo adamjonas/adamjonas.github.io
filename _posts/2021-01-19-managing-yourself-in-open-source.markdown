@@ -2,7 +2,9 @@
 layout: post
 title:  "Managing Yourself in Open Source"
 date:   2021-01-19 14:17:39 -0500
-categories: bitcoin
+permalink: /managing-yourself-in-open-source/
+redirect_from:
+  - /bitcoin/managing-yourself-in-open-source/
 ---
 Corporate performance reviews are anathema to open-source contributors, especially in Bitcoin. For many who have suffered from corporate constraints, being your own boss is a goal in itself. But I've observed this freedom can bring all sorts of unanticipated effects as well.
 

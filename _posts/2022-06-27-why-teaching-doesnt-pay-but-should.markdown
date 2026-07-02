@@ -2,7 +2,9 @@
 layout: post
 title:  "Why teaching doesn't pay... but should"
 date:   2022-06-27 08:57:39 -0500
-categories: bitcoin teaching
+categories: teaching
+redirect_from:
+  - /bitcoin/teaching/why-teaching-doesnt-pay-but-should/
 ---
 
 [Qala](https://qala.dev/) is kicking off a trend of new programs that will train bitcoin and lightning developers. But before we can do that, we need to find the teachers to inspire, motivate and unblock the new generation willing to endure the pain of learning. If bitcoin is going to be a paradigm shift, we need to start with who we are putting in the front of the room. Teaching is about as high-leverage an activity as there is, so we need to elevate the teacher's role in our ecosystem and start with incentivizing teachers properly.

@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "Bitcoin Study Groups and Educational Experiments"
+title:  "Study Groups and Educational Experiments"
 date:   2021-01-15 14:17:39 -0500
-categories: bitcoin education
+categories: education
+redirect_from:
+  - /bitcoin/education/bitcoin-study-groups/
 ---
 I've fielded a lot of questions about our plans for the [Chaincode residency](http://residency.chaincode.com/). While an in-person program isn't a great fit for the times, we have no plans to move it online because we felt we'd lose too many essential components that made the program special.
 

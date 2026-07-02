@@ -1,7 +1,16 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-layout: home
-paginate: true
+# Home page: all posts except Bitcoin writing, which lives at /bitcoin/.
+layout: page
 ---
+
+<div class="entries-list">
+  {%- for entry in site.posts -%}
+    {%- unless entry.categories contains 'bitcoin' -%}
+      {% include entry.html %}
+    {%- endunless -%}
+  {%- endfor -%}
+</div>
+
+<div class="archive-links">
+  <p><a href="/bitcoin/"><strong>Bitcoin &amp; open-source development</strong></a>: CoreDev retrospectives, funding essays, and Bitcoin Core notes.</p>
+</div>

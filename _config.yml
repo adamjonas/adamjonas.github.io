@@ -20,7 +20,7 @@
 
 title: Adam Jonas
 email:
-description: >- # this means to ignore newlines until "baseurl:"
+description: "Writing on open source, science, and building systems nobody controls."
 github_username:  adamjonas
 
 # Build settings
@@ -126,6 +126,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-paginate
+  - jekyll-redirect-from
 
 # Front Matter Defaults
 defaults:
