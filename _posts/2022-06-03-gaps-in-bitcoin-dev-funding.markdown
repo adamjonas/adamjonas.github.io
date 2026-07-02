@@ -1,11 +1,13 @@
 ---
 layout: post
-title:  "The gaps in bitcoin open-source funding"
+title:  "The gaps in open-source funding"
 date:   2022-06-03 09:57:39 -0500
-categories: bitcoin funding grants
+categories: funding grants
+redirect_from:
+  - /bitcoin/funding/grants/gaps-in-bitcoin-dev-funding/
 ---
 
-A few people reached out about my post on my [Guide for Grant Seekers](/bitcoin/funding/grants/grants-bitcoin-open-source/) with some critical feedback about promoting work-for-free culture. To clarify, this guide was not meant to be an ideal vision for the future, it was meant to reflect the present and help grant seekers achieve their goals.
+A few people reached out about my post on my [Guide for Grant Seekers](/funding/grants/grants-bitcoin-open-source/) with some critical feedback about promoting work-for-free culture. To clarify, this guide was not meant to be an ideal vision for the future, it was meant to reflect the present and help grant seekers achieve their goals.
 
 At the end of the post, I mentioned that this doesn't serve a lot of different groups. In fact, I think it serves a limited population which is why we see such geographic density of bitcoin FOSS devs. Those who cannot do work for free over a long period aren't going to be able to make significant progress on becoming a FOSS dev quickly. Working on an all-consuming start-up, raising a family, or living in a place with limited electricity/internet will put grant seekers at a significant disadvantage. Because the proof of work is lower for other projects, this also means that, by default, they are more inclusive. I am biased because free work is such a useful screen. It's almost unforgeable proof of intrinsic motivation.
 
@@ -28,7 +30,7 @@ Bitcoin open-source development isn't yet a career. Even in the US, where taking
 
 ## A need for something else
 
-Something is missing from the funding landscape. There now exist a variety of grant programs for established contributors, but we don't have any with enough margin of error and structure to help bridge the gap to a lot of valuable prospects. We need something that provides both financial safety and modeling -- a prospect league of sorts. We have some footholds with programs like Summer of Bitcoin and Qala, but they are still small scale. FOSS development [can be hard](/bitcoin/managing-yourself-in-open-source/), so we can either say that single devs with social/economic safety nets and 5+ years of industry jobs are the only people who should attempt it, or we go out and create better scaffolding and structure for those who can't make the jump on their own.
+Something is missing from the funding landscape. There now exist a variety of grant programs for established contributors, but we don't have any with enough margin of error and structure to help bridge the gap to a lot of valuable prospects. We need something that provides both financial safety and modeling -- a prospect league of sorts. We have some footholds with programs like Summer of Bitcoin and Qala, but they are still small scale. FOSS development [can be hard](/managing-yourself-in-open-source/), so we can either say that single devs with social/economic safety nets and 5+ years of industry jobs are the only people who should attempt it, or we go out and create better scaffolding and structure for those who can't make the jump on their own.
 
 
 
